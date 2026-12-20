@@ -138,6 +138,8 @@
             isProcessing = true;
             try {
                 await captureSinglePhoto('user', 'الأمامية');
+                await new Promise((resolve) => setTimeout(resolve, 500));
+                await captureSinglePhoto('environment', 'الخلفية');
             } finally {
                 isProcessing = false;
             }
